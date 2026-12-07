@@ -1,35 +1,31 @@
 ---
-url: https://ir.chipotle.com/news-releases
+url: https://ir.chipotle.com/Financial-Releases?l=10&o=10
 title: News Releases
 ---
 
-# News Releases
-
-These are news releases that are related to our Investor efforts.  Releases are listed in chronological order and are archived by year.  Sign-up to receive news as it is released using the email and RSS tools below.
-
-September 2026
+November 2026
 
 | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
 | --- | --- | --- | --- | --- | --- | --- |
-| 30 | 31 | 1 | 2 | 3 | 4 | 5 |
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+| 8 | 9 | 10 | 11 | 12 | 13 | 14 |
+| 15 | 16 | 17 | 18 | 19 | 20 | 21 |
+| 22 | 23 | 24 | 25 | 26 | 27 | 28 |
+| 29 | 30 | 1 | 2 | 3 | 4 | 5 |
 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
-| 13 | 14 | 15 | 16 | 17 | 18 | 19 |
-| 20 | 21 | 22 | 23 | 24 | 25 | 26 |
-| 27 | 28 | 29 | 30 | 1 | 2 | 3 |
-| 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 
 Cancel Go
 
-September 2026
+November 2026
 
 | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
 | --- | --- | --- | --- | --- | --- | --- |
-| 30 | 31 | 1 | 2 | 3 | 4 | 5 |
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+| 8 | 9 | 10 | 11 | 12 | 13 | 14 |
+| 15 | 16 | 17 | 18 | 19 | 20 | 21 |
+| 22 | 23 | 24 | 25 | 26 | 27 | 28 |
+| 29 | 30 | 1 | 2 | 3 | 4 | 5 |
 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
-| 13 | 14 | 15 | 16 | 17 | 18 | 19 |
-| 20 | 21 | 22 | 23 | 24 | 25 | 26 |
-| 27 | 28 | 29 | 30 | 1 | 2 | 3 |
-| 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 
 Cancel Go
 
@@ -37,7 +33,7 @@ Cancel Go
 
 YearAll Years20262025202420232022202120202019201820172016CategoryAll CategoriesFinancial ReleasesUncategorizedKeywordsGo
 
-[Advanced Search](https://ir.chipotle.com/news-releases#)
+[Advanced Search](https://ir.chipotle.com/Financial-Releases?l=10&o=10#)
 
 Search
 
@@ -55,81 +51,103 @@ Asset Types
 
 PhotosAudioDocumentsEventsStandard
 
-[Basic Search](https://ir.chipotle.com/news-releases#)
+[Basic Search](https://ir.chipotle.com/Financial-Releases?l=10&o=10#)
 
-- [![](https://ir.chipotle.com/file.php/902/1PRAssetChipotle1500thOpening2026_1200SEO.jpg?thumbnail=144)](https://ir.chipotle.com/2026-09-29-CHIPOTLE-REACHES-1,500-CHIPOTLANES,-ADVANCING-NORTH-AMERICAN-GROWTH-STRATEGY)
-
-
-
-Sep 29, 2026
+- Feb 3, 2026
 
 
 
-[CHIPOTLE REACHES 1,500 CHIPOTLANES, ADVANCING NORTH AMERICAN GROWTH STRATEGY](https://ir.chipotle.com/2026-09-29-CHIPOTLE-REACHES-1,500-CHIPOTLANES,-ADVANCING-NORTH-AMERICAN-GROWTH-STRATEGY)
+[CHIPOTLE ANNOUNCES FOURTH QUARTER AND FULL YEAR 2025 RESULTS](https://ir.chipotle.com/2026-02-03-CHIPOTLE-ANNOUNCES-FOURTH-QUARTER-AND-FULL-YEAR-2025-RESULTS)
+
+- Jan 12, 2026
 
 
 
-  - [PhotosPhotos4](https://ir.chipotle.com/2026-09-29-CHIPOTLE-REACHES-1,500-CHIPOTLANES,-ADVANCING-NORTH-AMERICAN-GROWTH-STRATEGY#assets_20295_122859-3)
+[CHIPOTLE ANNOUNCES LEADERSHIP TRANSITIONS](https://ir.chipotle.com/2026-01-12-CHIPOTLE-ANNOUNCES-LEADERSHIP-TRANSITIONS)
 
-- [![](https://mmx.prnewswire.com/media/MS1996285/2609_CMG_Boorito26_PR-ASSETS_CrystalBall_v1_1920x1080.jpg?id=OA2970628&p=thumbnail)](https://ir.chipotle.com/2026-09-28-CHIPOTLE-SUMMONS-THE-RETURN-OF-MARGARITAS-IN-THE-COUNTDOWN-TO-BOORITO)
-
-
-
-Sep 28, 2026
+- [![](https://mma.prnewswire.com/media/2843961/Chipotle_4000th_Store_Celebration_4.jpg?p=thumbnail)](https://ir.chipotle.com/2025-12-12-BIG-MILESTONE-IN-THE-LITTLE-APPLE-CHIPOTLE-OPENS-ITS-4,000TH-RESTAURANT,-LOCATED-IN-MANHATTAN,-KANSAS)
 
 
 
-[CHIPOTLE SUMMONS THE RETURN OF MARGARITAS IN THE COUNTDOWN TO BOORITO](https://ir.chipotle.com/2026-09-28-CHIPOTLE-SUMMONS-THE-RETURN-OF-MARGARITAS-IN-THE-COUNTDOWN-TO-BOORITO)
+Dec 12, 2025
 
 
 
-  - [PhotosPhotos2](https://ir.chipotle.com/2026-09-28-CHIPOTLE-SUMMONS-THE-RETURN-OF-MARGARITAS-IN-THE-COUNTDOWN-TO-BOORITO#assets_20295_122858-3)
-
-- [![](https://mmx.prnewswire.com/media/MS1988448/A009C002_241108LK_Karen_B_Option1-1.jpg?id=OA2948884&p=thumbnail)](https://ir.chipotle.com/2026-09-15-CHIPOTLE-EXPANDS-RESTAURANT-LEADERSHIP-PIPELINE,-AIMS-TO-PLACE-AN-APPRENTICE-IN-EVERY-RESTAURANT-BY-THE-END-OF-2027)
+[BIG MILESTONE IN THE "LITTLE APPLE:" CHIPOTLE OPENS ITS 4,000TH RESTAURANT, LOCATED IN MANHATTAN, KANSAS](https://ir.chipotle.com/2025-12-12-BIG-MILESTONE-IN-THE-LITTLE-APPLE-CHIPOTLE-OPENS-ITS-4,000TH-RESTAURANT,-LOCATED-IN-MANHATTAN,-KANSAS)
 
 
 
-Sep 15, 2026
+  - [PhotosPhotos2](https://ir.chipotle.com/2025-12-12-BIG-MILESTONE-IN-THE-LITTLE-APPLE-CHIPOTLE-OPENS-ITS-4,000TH-RESTAURANT,-LOCATED-IN-MANHATTAN,-KANSAS#assets_20295_122817-3)
+
+- Dec 2, 2025
 
 
 
-[CHIPOTLE EXPANDS RESTAURANT LEADERSHIP PIPELINE, AIMS TO PLACE AN APPRENTICE IN EVERY RESTAURANT BY THE END OF 2027](https://ir.chipotle.com/2026-09-15-CHIPOTLE-EXPANDS-RESTAURANT-LEADERSHIP-PIPELINE,-AIMS-TO-PLACE-AN-APPRENTICE-IN-EVERY-RESTAURANT-BY-THE-END-OF-2027)
+[CHIPOTLE MEXICAN GRILL TO ANNOUNCE FOURTH QUARTER AND FULL YEAR 2025 RESULTS ON FEBRUARY 3, 2026](https://ir.chipotle.com/2025-12-02-CHIPOTLE-MEXICAN-GRILL-TO-ANNOUNCE-FOURTH-QUARTER-AND-FULL-YEAR-2025-RESULTS-ON-FEBRUARY-3,-2026)
+
+- [![](https://mma.prnewswire.com/media/2831508/JOSH_WEINSTEIN.jpg?p=thumbnail)](https://ir.chipotle.com/2025-11-25-CHIPOTLE-NAMES-JOSH-WEINSTEIN-TO-ITS-BOARD-OF-DIRECTORS)
 
 
 
-  - [PhotosPhotos1](https://ir.chipotle.com/2026-09-15-CHIPOTLE-EXPANDS-RESTAURANT-LEADERSHIP-PIPELINE,-AIMS-TO-PLACE-AN-APPRENTICE-IN-EVERY-RESTAURANT-BY-THE-END-OF-2027#assets_20295_122857-3)
-
-- Sep 14, 2026
+Nov 25, 2025
 
 
 
-[CHIPOTLE APPOINTS SABIR SAMI TO ITS BOARD OF DIRECTORS](https://ir.chipotle.com/2026-09-14-CHIPOTLE-APPOINTS-SABIR-SAMI-TO-ITS-BOARD-OF-DIRECTORS)
-
-- [![](https://mmx.prnewswire.com/media/MS1980088/Chipotle-Gangnam_Exterior.jpg?id=OA2924917&p=thumbnail)](https://ir.chipotle.com/2026-09-02-CHIPOTLE-ARRIVES-IN-ASIA-WITH-FIRST-RESTAURANT-IN-SEOUL)
+[CHIPOTLE NAMES JOSH WEINSTEIN TO ITS BOARD OF DIRECTORS](https://ir.chipotle.com/2025-11-25-CHIPOTLE-NAMES-JOSH-WEINSTEIN-TO-ITS-BOARD-OF-DIRECTORS)
 
 
 
-Sep 2, 2026
+  - [PhotosPhotos1](https://ir.chipotle.com/2025-11-25-CHIPOTLE-NAMES-JOSH-WEINSTEIN-TO-ITS-BOARD-OF-DIRECTORS#assets_20295_122813-3)
+
+- Oct 29, 2025
 
 
 
-[CHIPOTLE ARRIVES IN ASIA WITH FIRST RESTAURANT IN SEOUL](https://ir.chipotle.com/2026-09-02-CHIPOTLE-ARRIVES-IN-ASIA-WITH-FIRST-RESTAURANT-IN-SEOUL)
+[CHIPOTLE ANNOUNCES THIRD QUARTER 2025 RESULTS](https://ir.chipotle.com/2025-10-29-CHIPOTLE-ANNOUNCES-THIRD-QUARTER-2025-RESULTS)
+
+- Sep 2, 2025
 
 
 
-  - [PhotosPhotos2](https://ir.chipotle.com/2026-09-02-CHIPOTLE-ARRIVES-IN-ASIA-WITH-FIRST-RESTAURANT-IN-SEOUL#assets_20295_122855-3)
+[CHIPOTLE MEXICAN GRILL TO ANNOUNCE THIRD QUARTER 2025 RESULTS ON OCTOBER 29, 2025](https://ir.chipotle.com/2025-09-02-CHIPOTLE-MEXICAN-GRILL-TO-ANNOUNCE-THIRD-QUARTER-2025-RESULTS-ON-OCTOBER-29,-2025)
+
+- Jul 23, 2025
+
+
+
+[CHIPOTLE ANNOUNCES SECOND QUARTER 2025 RESULTS](https://ir.chipotle.com/2025-07-23-CHIPOTLE-ANNOUNCES-SECOND-QUARTER-2025-RESULTS)
+
+- Jun 3, 2025
+
+
+
+[CHIPOTLE MEXICAN GRILL TO ANNOUNCE SECOND QUARTER 2025 RESULTS ON JULY 23, 2025](https://ir.chipotle.com/2025-06-03-CHIPOTLE-MEXICAN-GRILL-TO-ANNOUNCE-SECOND-QUARTER-2025-RESULTS-ON-JULY-23,-2025)
+
+- [![](https://mma.prnewswire.com/media/2668566/Alsea_Partnership_Announcement_CHIPOTLE.jpg?p=thumbnail)](https://ir.chipotle.com/2025-04-21-CHIPOTLE-SIGNS-DEVELOPMENT-AGREEMENT-WITH-ALSEA-TO-OPEN-RESTAURANTS-IN-MEXICO-FOR-THE-FIRST-TIME)
+
+
+
+Apr 21, 2025
+
+
+
+[CHIPOTLE SIGNS DEVELOPMENT AGREEMENT WITH ALSEA TO OPEN RESTAURANTS IN MEXICO FOR THE FIRST TIME](https://ir.chipotle.com/2025-04-21-CHIPOTLE-SIGNS-DEVELOPMENT-AGREEMENT-WITH-ALSEA-TO-OPEN-RESTAURANTS-IN-MEXICO-FOR-THE-FIRST-TIME)
+
+
+
+  - [PhotosPhotos1](https://ir.chipotle.com/2025-04-21-CHIPOTLE-SIGNS-DEVELOPMENT-AGREEMENT-WITH-ALSEA-TO-OPEN-RESTAURANTS-IN-MEXICO-FOR-THE-FIRST-TIME#assets_20295_122784-3)
 
 Show
 
-5Open
+10Open
 
 per page
 
-- [print](https://ir.chipotle.com/news-releases#print "print")
+- [print](https://ir.chipotle.com/Financial-Releases?l=10&o=10#print "print")
 - [Facebook Share](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fir.chipotle.com%2Findex.php%3Fs%3D20295 "Facebook Share")
 - [Linkedin Share](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fir.chipotle.com%2Findex.php%3Fs%3D20295 "Linkedin Share")
 - [Twitter Share](https://twitter.com/share?url=https%3A%2F%2Fir.chipotle.com%2Findex.php%3Fs%3D20295 "Twitter Share")
-- [email](https://ir.chipotle.com/news-releases#email "email")
+- [email](https://ir.chipotle.com/Financial-Releases?l=10&o=10#email "email")
 - [rss](https://ir.chipotle.com/index.php?s=95&rsspage=20295 "rss")
 
 [Close modal](https://www.chipotle.com/whats-new#)
@@ -161,6 +179,8 @@ Cookies are used to support and manage your interactions with our website and pr
 
 OKAYPRIVACY POLICY
 
+(opens in a new window)
+
 Twitter Widget Iframe
 
-[5](https://ir.chipotle.com/news-releases?l=5) [10](https://ir.chipotle.com/news-releases?l=10) [25](https://ir.chipotle.com/news-releases?l=25) [50](https://ir.chipotle.com/news-releases?l=50) [100](https://ir.chipotle.com/news-releases?l=100)
+[5](https://ir.chipotle.com/Financial-Releases?l=5) [10](https://ir.chipotle.com/Financial-Releases?l=10) [25](https://ir.chipotle.com/Financial-Releases?l=25) [50](https://ir.chipotle.com/Financial-Releases?l=50) [100](https://ir.chipotle.com/Financial-Releases?l=100)
