@@ -1,281 +1,460 @@
 ---
-url: https://ir.chipotle.com/Financial-Releases?l=25&o=100
+url: https://ir.chipotle.com/Financial-Releases?l=50
 title: News Releases
 ---
 
-November 2026
+December 2026
 
 | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-| 8 | 9 | 10 | 11 | 12 | 13 | 14 |
-| 15 | 16 | 17 | 18 | 19 | 20 | 21 |
-| 22 | 23 | 24 | 25 | 26 | 27 | 28 |
-| 29 | 30 | 1 | 2 | 3 | 4 | 5 |
-| 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
 
-Cancel Go
-
-November 2026
+December 2026
 
 | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-| 8 | 9 | 10 | 11 | 12 | 13 | 14 |
-| 15 | 16 | 17 | 18 | 19 | 20 | 21 |
-| 22 | 23 | 24 | 25 | 26 | 27 | 28 |
-| 29 | 30 | 1 | 2 | 3 | 4 | 5 |
-| 6 | 7 | 8 | 9 | 10 | 11 | 12 |
-
-Cancel Go
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
 
 [Alerts![](https://ir.chipotle.com/images/webdriver/email_alerts.png)](https://ir.chipotle.com/alerts?type=1)
 
-YearAll Years20262025202420232022202120202019201820172016CategoryAll CategoriesFinancial ReleasesUncategorizedKeywordsGo
+- [![](https://mmx.prnewswire.com/media/MS2052919/A022C002_2411204N-_Lissette_B-1-1.jpg?id=OA3128634&p=thumbnail)](https://ir.chipotle.com/2026-12-14-CHIPOTLE-INTRODUCES-AI-POWERED-PREP-TECHNOLOGY-AND-NAMES-FIRST-VP-OF-AI)
 
-[Advanced Search](https://ir.chipotle.com/Financial-Releases?l=25&o=100#)
 
-Search
 
-Search Headlines Only
+Dec 14, 2026
 
-Category
 
-All CategoriesFinancial ReleasesUncategorized
 
-From
+[CHIPOTLE INTRODUCES AI-POWERED PREP TECHNOLOGY AND NAMES FIRST VP OF AI](https://ir.chipotle.com/2026-12-14-CHIPOTLE-INTRODUCES-AI-POWERED-PREP-TECHNOLOGY-AND-NAMES-FIRST-VP-OF-AI)
 
-To
 
-Asset Types
 
-PhotosAudioDocumentsEventsStandard
+  - [Photos1](https://ir.chipotle.com/2026-12-14-CHIPOTLE-INTRODUCES-AI-POWERED-PREP-TECHNOLOGY-AND-NAMES-FIRST-VP-OF-AI#assets_20295_122869-3)
 
-[Basic Search](https://ir.chipotle.com/Financial-Releases?l=25&o=100#)
+- Dec 10, 2026
 
-- Oct 18, 2018
 
 
+[CHIPOTLE MEXICAN GRILL TO ANNOUNCE FOURTH QUARTER AND FULL YEAR 2026 RESULTS ON FEBRUARY 2, 2027](https://ir.chipotle.com/2026-12-10-CHIPOTLE-MEXICAN-GRILL-TO-ANNOUNCE-FOURTH-QUARTER-AND-FULL-YEAR-2026-RESULTS-ON-FEBRUARY-2,-2027)
 
-[Chipotle Mexican Grill To Announce Third Quarter Results On October 25](https://ir.chipotle.com/2018-10-18-Chipotle-Mexican-Grill-To-Announce-Third-Quarter-Results-On-October-25)
+- Oct 28, 2026
 
-- [![](https://mma.prnewswire.com/media/723463/Chipotle_Mexican_Grill_Inc_Brian_Niccol_CEO.jpg?p=thumbnail)](https://ir.chipotle.com/2018-07-26-Chipotle-Announces-Second-Quarter-2018-Results)
 
 
+[CHIPOTLE ANNOUNCES THIRD QUARTER 2026 RESULTS](https://ir.chipotle.com/2026-10-28-CHIPOTLE-ANNOUNCES-THIRD-QUARTER-2026-RESULTS)
 
-Jul 26, 2018
+- [![](https://ir.chipotle.com/file.php/902/1PRAssetChipotle1500thOpening2026_1200SEO.jpg?thumbnail=144)](https://ir.chipotle.com/2026-09-29-CHIPOTLE-REACHES-1,500-CHIPOTLANES,-ADVANCING-NORTH-AMERICAN-GROWTH-STRATEGY)
 
 
 
-[Chipotle Announces Second Quarter 2018 Results](https://ir.chipotle.com/2018-07-26-Chipotle-Announces-Second-Quarter-2018-Results)
+Sep 29, 2026
 
 
 
-SALES COMP ACCELERATED, DRIVING 8.3% REVENUE INCREASE AND RESTAURANT MARGIN EXPANSION TO 19.7%
+[CHIPOTLE REACHES 1,500 CHIPOTLANES, ADVANCING NORTH AMERICAN GROWTH STRATEGY](https://ir.chipotle.com/2026-09-29-CHIPOTLE-REACHES-1,500-CHIPOTLANES,-ADVANCING-NORTH-AMERICAN-GROWTH-STRATEGY)
 
 
 
-  - [PhotosPhotos1](https://ir.chipotle.com/2018-07-26-Chipotle-Announces-Second-Quarter-2018-Results#assets_20295_122475-3)
+  - [Photos4](https://ir.chipotle.com/2026-09-29-CHIPOTLE-REACHES-1,500-CHIPOTLANES,-ADVANCING-NORTH-AMERICAN-GROWTH-STRATEGY#assets_20295_122859-3)
 
-- Jun 13, 2018
+- Sep 14, 2026
 
 
 
-[Chipotle Mexican Grill Will Announce Second Quarter Results On July 26](https://ir.chipotle.com/2018-06-13-Chipotle-Mexican-Grill-Will-Announce-Second-Quarter-Results-On-July-26)
+[CHIPOTLE APPOINTS SABIR SAMI TO ITS BOARD OF DIRECTORS](https://ir.chipotle.com/2026-09-14-CHIPOTLE-APPOINTS-SABIR-SAMI-TO-ITS-BOARD-OF-DIRECTORS)
 
-- May 15, 2018
+- Sep 1, 2026
 
 
 
-[Chipotle Mexican Grill, Inc. To Hold Special Investor Call On June 27](https://ir.chipotle.com/2018-05-15-Chipotle-Mexican-Grill-Inc-To-Hold-Special-Investor-Call-On-June-27)
+[CHIPOTLE MEXICAN GRILL TO ANNOUNCE THIRD QUARTER 2026 RESULTS ON OCTOBER 28, 2026](https://ir.chipotle.com/2026-09-01-CHIPOTLE-MEXICAN-GRILL-TO-ANNOUNCE-THIRD-QUARTER-2026-RESULTS-ON-OCTOBER-28,-2026)
 
-- Apr 25, 2018
+- Jul 29, 2026
 
 
 
-[Chipotle First Quarter Earnings Per Share Increases 33% To $2.13 On Revenue Increase Of 7.4%](https://ir.chipotle.com/2018-04-25-Chipotle-First-Quarter-Earnings-Per-Share-Increases-33-To-2-13-On-Revenue-Increase-Of-7-4)
+[CHIPOTLE RAISES FULL YEAR COMPARABLE SALES GUIDANCE ON STRONG Q2 MOMENTUM](https://ir.chipotle.com/2026-07-29-CHIPOTLE-RAISES-FULL-YEAR-COMPARABLE-SALES-GUIDANCE-ON-STRONG-Q2-MOMENTUM)
 
-- Apr 20, 2018
+- [![](https://mmx.prnewswire.com/media/MS1881435/Chipotle-Mexican-Grill.jpg?id=OA2759598&p=thumbnail)](https://ir.chipotle.com/2026-07-13-CHIPOTLE-ENTERS-MEXICO-WITH-FIRST-RESTAURANT-IN-NUEVO-LEON)
 
 
 
-[Chipotle Names Marissa Andrada Chief Human Resources Officer](https://ir.chipotle.com/2018-04-20-Chipotle-Names-Marissa-Andrada-Chief-Human-Resources-Officer)
+Jul 13, 2026
 
-- Mar 22, 2018
 
 
+[CHIPOTLE ENTERS MEXICO WITH FIRST RESTAURANT IN NUEVO LEÓN](https://ir.chipotle.com/2026-07-13-CHIPOTLE-ENTERS-MEXICO-WITH-FIRST-RESTAURANT-IN-NUEVO-LEON)
 
-[Chipotle Mexican Grill, Inc. To Announce First Quarter 2018 Results On April 25, 2018](https://ir.chipotle.com/news-releases?item=122459)
 
-- Mar 20, 2018
 
+  - [Photos2](https://ir.chipotle.com/2026-07-13-CHIPOTLE-ENTERS-MEXICO-WITH-FIRST-RESTAURANT-IN-NUEVO-LEON#assets_20295_122843-3)
 
+- Jun 2, 2026
 
-[Chipotle Names Chris Brandt Chief Marketing Officer](https://ir.chipotle.com/news-releases?item=122457)
 
-- Mar 6, 2018
 
+[CHIPOTLE MEXICAN GRILL TO ANNOUNCE SECOND QUARTER 2026 RESULTS ON JULY 29, 2026](https://ir.chipotle.com/2026-06-02-CHIPOTLE-MEXICAN-GRILL-TO-ANNOUNCE-SECOND-QUARTER-2026-RESULTS-ON-JULY-29,-2026)
 
+- Apr 29, 2026
 
-[Chipotle Grants CEO Brian Niccol Inducement Awards Pursuant To NYSE Rule 303A.08](https://ir.chipotle.com/news-releases?item=122456)
 
-- Feb 13, 2018
 
+[CHIPOTLE ANNOUNCES FIRST QUARTER 2026 RESULTS](https://ir.chipotle.com/2026-04-29-CHIPOTLE-ANNOUNCES-FIRST-QUARTER-2026-RESULTS)
 
+- Apr 27, 2026
 
-[Chipotle Names Brian Niccol Chief Executive Officer](https://ir.chipotle.com/news-releases?item=122376)
 
-- Feb 6, 2018
 
+[CHIPOTLE TAPS AWARD-WINNING FERNANDO MACHADO AS CHIEF BRAND OFFICER](https://ir.chipotle.com/2026-04-27-CHIPOTLE-TAPS-AWARD-WINNING-FERNANDO-MACHADO-AS-CHIEF-BRAND-OFFICER)
 
+- Mar 17, 2026
 
-[Chipotle Fourth Quarter Earnings Per Share Grows 182% to $1.55 on Revenue Increase of 7.3%](https://ir.chipotle.com/news-releases?item=122379)
 
-- Jan 9, 2018
 
+[CHIPOTLE MEXICAN GRILL TO ANNOUNCE FIRST QUARTER 2026 RESULTS ON APRIL 29, 2026](https://ir.chipotle.com/2026-03-17-CHIPOTLE-MEXICAN-GRILL-TO-ANNOUNCE-FIRST-QUARTER-2026-RESULTS-ON-APRIL-29,-2026)
 
+- Feb 3, 2026
 
-[Chipotle Mexican Grill, Inc. to Announce Fourth Quarter and Full Year 2017 Results on February 6, 2018](https://ir.chipotle.com/news-releases?item=122381)
 
-- Nov 29, 2017
 
+[CHIPOTLE ANNOUNCES FOURTH QUARTER AND FULL YEAR 2025 RESULTS](https://ir.chipotle.com/2026-02-03-CHIPOTLE-ANNOUNCES-FOURTH-QUARTER-AND-FULL-YEAR-2025-RESULTS)
 
+- Jan 12, 2026
 
-[Chipotle Begins Search for New CEO](https://ir.chipotle.com/news-releases?item=122384)
 
 
+[CHIPOTLE ANNOUNCES LEADERSHIP TRANSITIONS](https://ir.chipotle.com/2026-01-12-CHIPOTLE-ANNOUNCES-LEADERSHIP-TRANSITIONS)
 
-Current Chairman, CEO and Founder Steve Ells to Become Executive Chairman with Primary Focus on Innovation Upon Completion of Search
+- [![](https://mma.prnewswire.com/media/2843961/Chipotle_4000th_Store_Celebration_4.jpg?p=thumbnail)](https://ir.chipotle.com/2025-12-12-BIG-MILESTONE-IN-THE-LITTLE-APPLE-CHIPOTLE-OPENS-ITS-4,000TH-RESTAURANT,-LOCATED-IN-MANHATTAN,-KANSAS)
 
-- Oct 24, 2017
 
 
+Dec 12, 2025
 
-[Chipotle Third Quarter Diluted EPS Increased 155% on 8.8% Revenue Growth](https://ir.chipotle.com/news-releases?item=122387)
 
-- Sep 25, 2017
 
+[BIG MILESTONE IN THE "LITTLE APPLE:" CHIPOTLE OPENS ITS 4,000TH RESTAURANT, LOCATED IN MANHATTAN, KANSAS](https://ir.chipotle.com/2025-12-12-BIG-MILESTONE-IN-THE-LITTLE-APPLE-CHIPOTLE-OPENS-ITS-4,000TH-RESTAURANT,-LOCATED-IN-MANHATTAN,-KANSAS)
 
 
-[Chipotle Mexican Grill, Inc. to Announce Third Quarter Results on October 24, 2017](https://ir.chipotle.com/news-releases?item=122391)
 
-- Aug 14, 2017
+  - [Photos2](https://ir.chipotle.com/2025-12-12-BIG-MILESTONE-IN-THE-LITTLE-APPLE-CHIPOTLE-OPENS-ITS-4,000TH-RESTAURANT,-LOCATED-IN-MANHATTAN,-KANSAS#assets_20295_122817-3)
 
+- Dec 2, 2025
 
 
-[Chipotle Names Laurie Schalow Chief Communications Officer](https://ir.chipotle.com/news-releases?item=122397)
 
+[CHIPOTLE MEXICAN GRILL TO ANNOUNCE FOURTH QUARTER AND FULL YEAR 2025 RESULTS ON FEBRUARY 3, 2026](https://ir.chipotle.com/2025-12-02-CHIPOTLE-MEXICAN-GRILL-TO-ANNOUNCE-FOURTH-QUARTER-AND-FULL-YEAR-2025-RESULTS-ON-FEBRUARY-3,-2026)
 
+- [![](https://mma.prnewswire.com/media/2831508/JOSH_WEINSTEIN.jpg?p=thumbnail)](https://ir.chipotle.com/2025-11-25-CHIPOTLE-NAMES-JOSH-WEINSTEIN-TO-ITS-BOARD-OF-DIRECTORS)
 
-Schalow brings more than 20 years of integrated communications experience to Chipotle executive team
 
-- Jul 25, 2017
 
+Nov 25, 2025
 
 
-[Chipotle Second Quarter Diluted EPS Increased 167% on Comparable Restaurant Sales Increase of 8.1% and Revenue Growth of 17.1%](https://ir.chipotle.com/news-releases?item=122398)
 
-- Jun 28, 2017
+[CHIPOTLE NAMES JOSH WEINSTEIN TO ITS BOARD OF DIRECTORS](https://ir.chipotle.com/2025-11-25-CHIPOTLE-NAMES-JOSH-WEINSTEIN-TO-ITS-BOARD-OF-DIRECTORS)
 
 
 
-[Chipotle Mexican Grill, Inc. to Announce Second Quarter Results on July 25, 2017](https://ir.chipotle.com/news-releases?item=122400)
+  - [Photos1](https://ir.chipotle.com/2025-11-25-CHIPOTLE-NAMES-JOSH-WEINSTEIN-TO-ITS-BOARD-OF-DIRECTORS#assets_20295_122813-3)
 
-- May 11, 2017
+- Oct 29, 2025
 
 
 
-[Chipotle Names Scott Boatwright Chief Restaurant Officer](https://ir.chipotle.com/news-releases?item=122403)
+[CHIPOTLE ANNOUNCES THIRD QUARTER 2025 RESULTS](https://ir.chipotle.com/2025-10-29-CHIPOTLE-ANNOUNCES-THIRD-QUARTER-2025-RESULTS)
 
+- Sep 2, 2025
 
 
-Boatwright brings nearly 20 years of restaurant operations experience to Chipotle executive team
 
-- Apr 25, 2017
+[CHIPOTLE MEXICAN GRILL TO ANNOUNCE THIRD QUARTER 2025 RESULTS ON OCTOBER 29, 2025](https://ir.chipotle.com/2025-09-02-CHIPOTLE-MEXICAN-GRILL-TO-ANNOUNCE-THIRD-QUARTER-2025-RESULTS-ON-OCTOBER-29,-2025)
 
+- Jul 23, 2025
 
 
-[Chipotle Mexican Grill, Inc. Announces First Quarter 2017 Results](https://ir.chipotle.com/news-releases?item=122407)
 
-- Apr 4, 2017
+[CHIPOTLE ANNOUNCES SECOND QUARTER 2025 RESULTS](https://ir.chipotle.com/2025-07-23-CHIPOTLE-ANNOUNCES-SECOND-QUARTER-2025-RESULTS)
 
+- Jun 3, 2025
 
 
-[Chipotle Mexican Grill, Inc. to Announce First Quarter Results on April 25, 2017](https://ir.chipotle.com/news-releases?item=122409)
 
-- Feb 2, 2017
+[CHIPOTLE MEXICAN GRILL TO ANNOUNCE SECOND QUARTER 2025 RESULTS ON JULY 23, 2025](https://ir.chipotle.com/2025-06-03-CHIPOTLE-MEXICAN-GRILL-TO-ANNOUNCE-SECOND-QUARTER-2025-RESULTS-ON-JULY-23,-2025)
 
+- [![](https://mma.prnewswire.com/media/2668566/Alsea_Partnership_Announcement_CHIPOTLE.jpg?p=thumbnail)](https://ir.chipotle.com/2025-04-21-CHIPOTLE-SIGNS-DEVELOPMENT-AGREEMENT-WITH-ALSEA-TO-OPEN-RESTAURANTS-IN-MEXICO-FOR-THE-FIRST-TIME)
 
 
-[Chipotle Mexican Grill, Inc. Announces Fourth Quarter and Full Year 2016 Results](https://ir.chipotle.com/news-releases?item=122415)
 
-- Jan 9, 2017
+Apr 21, 2025
 
 
 
-[Chipotle Mexican Grill, Inc. to Present at ICR Conference 2017](https://ir.chipotle.com/news-releases?item=122419)
+[CHIPOTLE SIGNS DEVELOPMENT AGREEMENT WITH ALSEA TO OPEN RESTAURANTS IN MEXICO FOR THE FIRST TIME](https://ir.chipotle.com/2025-04-21-CHIPOTLE-SIGNS-DEVELOPMENT-AGREEMENT-WITH-ALSEA-TO-OPEN-RESTAURANTS-IN-MEXICO-FOR-THE-FIRST-TIME)
 
-- Dec 22, 2016
 
 
+  - [Photos1](https://ir.chipotle.com/2025-04-21-CHIPOTLE-SIGNS-DEVELOPMENT-AGREEMENT-WITH-ALSEA-TO-OPEN-RESTAURANTS-IN-MEXICO-FOR-THE-FIRST-TIME#assets_20295_122784-3)
 
-[Chipotle Mexican Grill, Inc. to Announce Fourth Quarter and Full Year 2016 Results on February 2, 2017](https://ir.chipotle.com/news-releases?item=122421)
+- Mar 18, 2025
 
-- Dec 16, 2016
 
 
+[CHIPOTLE MEXICAN GRILL TO ANNOUNCE FIRST QUARTER 2025 RESULTS ON APRIL 23, 2025](https://ir.chipotle.com/2025-03-18-CHIPOTLE-MEXICAN-GRILL-TO-ANNOUNCE-FIRST-QUARTER-2025-RESULTS-ON-APRIL-23,-2025)
 
-[Chipotle Names Four New Directors as Part of Board Refresh Initiative](https://ir.chipotle.com/news-releases?item=122422)
+- Feb 4, 2025
 
 
 
-Paul Cappuccio, Robin Hickenlooper, Ali Namvar and Matthew Paull Join Chipotle Board of Directors
+[CHIPOTLE ANNOUNCES FOURTH QUARTER AND FULL YEAR 2024 RESULTS](https://ir.chipotle.com/2025-02-04-CHIPOTLE-ANNOUNCES-FOURTH-QUARTER-AND-FULL-YEAR-2024-RESULTS)
+
+- [![](https://mma.prnewswire.com/media/2598324/Chipotle_Plantible_Duckweed.jpg?p=thumbnail)](https://ir.chipotle.com/2025-01-15-CHIPOTLES-CULTIVATE-NEXT-FUND-INVESTS-IN-AQUATIC-PLANT-BASED-TECHNOLOGIES-THAT-AIM-TO-EMULATE-ANIMAL-PROTEIN-AND-SCALE-MORE-SUSTAINABLE-CATTLE-FEED)
+
+
+
+Jan 15, 2025
+
+
+
+[CHIPOTLE'S CULTIVATE NEXT FUND INVESTS IN AQUATIC PLANT-BASED TECHNOLOGIES THAT AIM TO EMULATE ANIMAL PROTEIN AND SCALE MORE SUSTAINABLE CATTLE FEED](https://ir.chipotle.com/2025-01-15-CHIPOTLES-CULTIVATE-NEXT-FUND-INVESTS-IN-AQUATIC-PLANT-BASED-TECHNOLOGIES-THAT-AIM-TO-EMULATE-ANIMAL-PROTEIN-AND-SCALE-MORE-SUSTAINABLE-CATTLE-FEED)
+
+
+
+  - [Photos2](https://ir.chipotle.com/2025-01-15-CHIPOTLES-CULTIVATE-NEXT-FUND-INVESTS-IN-AQUATIC-PLANT-BASED-TECHNOLOGIES-THAT-AIM-TO-EMULATE-ANIMAL-PROTEIN-AND-SCALE-MORE-SUSTAINABLE-CATTLE-FEED#assets_20295_122775-3)
+
+- Dec 3, 2024
+
+
+
+[CHIPOTLE MEXICAN GRILL TO ANNOUNCE FOURTH QUARTER AND FULL YEAR 2024 RESULTS ON FEBRUARY 4, 2025](https://ir.chipotle.com/2024-12-03-CHIPOTLE-MEXICAN-GRILL-TO-ANNOUNCE-FOURTH-QUARTER-AND-FULL-YEAR-2024-RESULTS-ON-FEBRUARY-4,-2025)
+
+- [![](https://mma.prnewswire.com/media/2554215/2024_ScottBoatwright_Chipotle_CEO.jpg?p=thumbnail)](https://ir.chipotle.com/2024-11-11-CHIPOTLE-NAMES-SCOTT-BOATWRIGHT-CHIEF-EXECUTIVE-OFFICER-AND-MEMBER-OF-THE-BOARD)
+
+
+
+Nov 11, 2024
+
+
+
+[CHIPOTLE NAMES SCOTT BOATWRIGHT CHIEF EXECUTIVE OFFICER AND MEMBER OF THE BOARD](https://ir.chipotle.com/2024-11-11-CHIPOTLE-NAMES-SCOTT-BOATWRIGHT-CHIEF-EXECUTIVE-OFFICER-AND-MEMBER-OF-THE-BOARD)
+
+
+
+  - [Photos1](https://ir.chipotle.com/2024-11-11-CHIPOTLE-NAMES-SCOTT-BOATWRIGHT-CHIEF-EXECUTIVE-OFFICER-AND-MEMBER-OF-THE-BOARD#assets_20295_122770-3)
+
+- Oct 29, 2024
+
+
+
+[CHIPOTLE ANNOUNCES THIRD QUARTER 2024 RESULTS](https://ir.chipotle.com/2024-10-29-CHIPOTLE-ANNOUNCES-THIRD-QUARTER-2024-RESULTS)
+
+- [![](https://mma.prnewswire.com/media/2530041/Lumachain.jpg?p=thumbnail)](https://ir.chipotle.com/2024-10-15-CHIPOTLES-CULTIVATE-NEXT-FUND-INVESTS-IN-AI-SUPPLY-CHAIN-SOLUTION-AND-EMERGING-FAST-CASUAL-CONCEPT)
+
+
+
+Oct 15, 2024
+
+
+
+[CHIPOTLE'S CULTIVATE NEXT FUND INVESTS IN AI SUPPLY CHAIN SOLUTION AND EMERGING FAST-CASUAL CONCEPT](https://ir.chipotle.com/2024-10-15-CHIPOTLES-CULTIVATE-NEXT-FUND-INVESTS-IN-AI-SUPPLY-CHAIN-SOLUTION-AND-EMERGING-FAST-CASUAL-CONCEPT)
+
+
+
+  - [Photos2](https://ir.chipotle.com/2024-10-15-CHIPOTLES-CULTIVATE-NEXT-FUND-INVESTS-IN-AI-SUPPLY-CHAIN-SOLUTION-AND-EMERGING-FAST-CASUAL-CONCEPT#assets_20295_122767-3)
+
+- Sep 4, 2024
+
+
+
+[CHIPOTLE MEXICAN GRILL TO ANNOUNCE THIRD QUARTER 2024 RESULTS ON OCTOBER 29, 2024](https://ir.chipotle.com/2024-09-04-CHIPOTLE-MEXICAN-GRILL-TO-ANNOUNCE-THIRD-QUARTER-2024-RESULTS-ON-OCTOBER-29,-2024)
+
+- [![](https://mma.prnewswire.com/media/2491961/Adam_Rymer_Chipotle.jpg?p=thumbnail)](https://ir.chipotle.com/2024-08-28-CHIPOTLE-ACCELERATES-THE-APPOINTMENT-OF-ADAM-RYMER-TO-CFO-AND-JAMIE-MCCONNELL-TO-CHIEF-ACCOUNTING-AND-ADMINISTRATIVE-OFFICER)
+
+
+
+Aug 28, 2024
+
+
+
+[CHIPOTLE ACCELERATES THE APPOINTMENT OF ADAM RYMER TO CFO AND JAMIE MCCONNELL TO CHIEF ACCOUNTING AND ADMINISTRATIVE OFFICER](https://ir.chipotle.com/2024-08-28-CHIPOTLE-ACCELERATES-THE-APPOINTMENT-OF-ADAM-RYMER-TO-CFO-AND-JAMIE-MCCONNELL-TO-CHIEF-ACCOUNTING-AND-ADMINISTRATIVE-OFFICER)
+
+
+
+  - [Photos1](https://ir.chipotle.com/2024-08-28-CHIPOTLE-ACCELERATES-THE-APPOINTMENT-OF-ADAM-RYMER-TO-CFO-AND-JAMIE-MCCONNELL-TO-CHIEF-ACCOUNTING-AND-ADMINISTRATIVE-OFFICER#assets_20295_122758-3)
+
+- Aug 13, 2024
+
+
+
+[CHIPOTLE ANNOUNCES CEO DEPARTURE](https://ir.chipotle.com/2024-08-13-CHIPOTLE-ANNOUNCES-CEO-DEPARTURE)
+
+- Jul 24, 2024
+
+
+
+[CHIPOTLE ANNOUNCES SECOND QUARTER 2024 RESULTS](https://ir.chipotle.com/2024-07-24-CHIPOTLE-ANNOUNCES-SECOND-QUARTER-2024-RESULTS)
+
+- [![](https://mma.prnewswire.com/media/2457506/Chipotle_CFO_Jack_Hartung.jpg?p=thumbnail)](https://ir.chipotle.com/2024-07-09-CHIPOTLE-ANNOUNCES-RETIREMENT-OF-CFO-JACK-HARTUNG-IN-2025)
+
+
+
+Jul 9, 2024
+
+
+
+[CHIPOTLE ANNOUNCES RETIREMENT OF CFO JACK HARTUNG IN 2025](https://ir.chipotle.com/2024-07-09-CHIPOTLE-ANNOUNCES-RETIREMENT-OF-CFO-JACK-HARTUNG-IN-2025)
+
+
+
+  - [Photos3](https://ir.chipotle.com/2024-07-09-CHIPOTLE-ANNOUNCES-RETIREMENT-OF-CFO-JACK-HARTUNG-IN-2025#assets_20295_122752-3)
+
+- Jun 26, 2024
+
+
+
+[CHIPOTLE (NYSE: CMG) SHARES TO BEGIN TRADING ON A POST-SPLIT BASIS TODAY](https://ir.chipotle.com/2024-06-26-CHIPOTLE-NYSE-CMG-SHARES-TO-BEGIN-TRADING-ON-A-POST-SPLIT-BASIS-TODAY)
+
+- Jun 6, 2024
+
+
+
+[CHIPOTLE SHAREHOLDER APPROVAL PAVES WAY FOR HISTORIC 50-FOR-1 STOCK SPLIT](https://ir.chipotle.com/2024-06-06-CHIPOTLE-SHAREHOLDER-APPROVAL-PAVES-WAY-FOR-HISTORIC-50-FOR-1-STOCK-SPLIT)
+
+- Jun 5, 2024
+
+
+
+[CHIPOTLE MEXICAN GRILL TO ANNOUNCE SECOND QUARTER 2024 RESULTS ON JULY 24, 2024](https://ir.chipotle.com/2024-06-05-CHIPOTLE-MEXICAN-GRILL-TO-ANNOUNCE-SECOND-QUARTER-2024-RESULTS-ON-JULY-24,-2024)
+
+- Apr 24, 2024
+
+
+
+[CHIPOTLE ANNOUNCES FIRST QUARTER 2024 RESULTS](https://ir.chipotle.com/2024-04-24-CHIPOTLE-ANNOUNCES-FIRST-QUARTER-2024-RESULTS)
+
+- [![](https://mma.prnewswire.com/media/2393080/Kuwait_Chipotle.jpg?p=thumbnail)](https://ir.chipotle.com/2024-04-22-CHIPOTLE-INTRODUCES-ITS-REAL-INGREDIENTS-TO-KUWAIT)
+
+
+
+Apr 22, 2024
+
+
+
+[CHIPOTLE INTRODUCES ITS REAL INGREDIENTS TO KUWAIT](https://ir.chipotle.com/2024-04-22-CHIPOTLE-INTRODUCES-ITS-REAL-INGREDIENTS-TO-KUWAIT)
+
+
+
+  - [Photos1](https://ir.chipotle.com/2024-04-22-CHIPOTLE-INTRODUCES-ITS-REAL-INGREDIENTS-TO-KUWAIT#assets_20295_122743-3)
+
+- Mar 19, 2024
+
+
+
+[CHIPOTLE BOARD OF DIRECTORS APPROVES 50-FOR-1 STOCK SPLIT](https://ir.chipotle.com/2024-03-19-CHIPOTLE-BOARD-OF-DIRECTORS-APPROVES-50-FOR-1-STOCK-SPLIT)
+
+- Mar 5, 2024
+
+
+
+[CHIPOTLE MEXICAN GRILL TO ANNOUNCE FIRST QUARTER 2024 RESULTS ON APRIL 24, 2024](https://ir.chipotle.com/2024-03-05-CHIPOTLE-MEXICAN-GRILL-TO-ANNOUNCE-FIRST-QUARTER-2024-RESULTS-ON-APRIL-24,-2024)
+
+- Feb 6, 2024
+
+
+
+[CHIPOTLE ANNOUNCES FOURTH QUARTER AND FULL YEAR 2023 RESULTS](https://ir.chipotle.com/2024-02-06-CHIPOTLE-ANNOUNCES-FOURTH-QUARTER-AND-FULL-YEAR-2023-RESULTS)
+
+- Dec 7, 2023
+
+
+
+[CHIPOTLE MEXICAN GRILL TO ANNOUNCE FOURTH QUARTER AND FULL YEAR 2023 RESULTS ON FEBRUARY 6, 2024](https://ir.chipotle.com/2023-12-07-CHIPOTLE-MEXICAN-GRILL-TO-ANNOUNCE-FOURTH-QUARTER-AND-FULL-YEAR-2023-RESULTS-ON-FEBRUARY-6,-2024)
+
+- [![](https://mma.prnewswire.com/media/2269821/Ilene_ESKENAZI.jpg?p=thumbnail)](https://ir.chipotle.com/2023-11-08-CHIPOTLE-NAMES-ILENE-ESKENAZI-CHIEF-HUMAN-RESOURCES-OFFICER)
+
+
+
+Nov 8, 2023
+
+
+
+[CHIPOTLE NAMES ILENE ESKENAZI CHIEF HUMAN RESOURCES OFFICER](https://ir.chipotle.com/2023-11-08-CHIPOTLE-NAMES-ILENE-ESKENAZI-CHIEF-HUMAN-RESOURCES-OFFICER)
+
+
+
+  - [Photos1](https://ir.chipotle.com/2023-11-08-CHIPOTLE-NAMES-ILENE-ESKENAZI-CHIEF-HUMAN-RESOURCES-OFFICER#assets_20295_122726-3)
+
+- Oct 26, 2023
+
+
+
+[CHIPOTLE ANNOUNCES THIRD QUARTER 2023 RESULTS](https://ir.chipotle.com/2023-10-26-CHIPOTLE-ANNOUNCES-THIRD-QUARTER-2023-RESULTS)
+
+- [![](https://mma.prnewswire.com/media/2211396/Chipotle_Laura_Fuentes.jpg?p=thumbnail)](https://ir.chipotle.com/2023-09-14-CHIPOTLE-APPOINTS-LAURA-FUENTES-TO-ITS-BOARD-OF-DIRECTORS)
+
+
+
+Sep 14, 2023
+
+
+
+[CHIPOTLE APPOINTS LAURA FUENTES TO ITS BOARD OF DIRECTORS](https://ir.chipotle.com/2023-09-14-CHIPOTLE-APPOINTS-LAURA-FUENTES-TO-ITS-BOARD-OF-DIRECTORS)
+
+
+
+  - [Photos1](https://ir.chipotle.com/2023-09-14-CHIPOTLE-APPOINTS-LAURA-FUENTES-TO-ITS-BOARD-OF-DIRECTORS#assets_20295_122722-3)
+
+- Sep 7, 2023
+
+
+
+[CHIPOTLE MEXICAN GRILL TO ANNOUNCE THIRD QUARTER 2023 RESULTS ON OCTOBER 26, 2023](https://ir.chipotle.com/2023-09-07-CHIPOTLE-MEXICAN-GRILL-TO-ANNOUNCE-THIRD-QUARTER-2023-RESULTS-ON-OCTOBER-26,-2023)
+
+- Jul 26, 2023
+
+
+
+[CHIPOTLE ANNOUNCES SECOND QUARTER 2023 RESULTS](https://ir.chipotle.com/2023-07-26-CHIPOTLE-ANNOUNCES-SECOND-QUARTER-2023-RESULTS)
+
+- [![](https://mma.prnewswire.com/media/2156055/Chipotle_Alshaya_PR_Asset.jpg?p=thumbnail)](https://ir.chipotle.com/2023-07-18-CHIPOTLE-ACCELERATES-INTERNATIONAL-EXPANSION-THROUGH-FIRST-EVER-DEVELOPMENT-AGREEMENT-WITH-ALSHAYA-GROUP-IN-MIDDLE-EAST)
+
+
+
+Jul 18, 2023
+
+
+
+[CHIPOTLE ACCELERATES INTERNATIONAL EXPANSION THROUGH FIRST-EVER DEVELOPMENT AGREEMENT WITH ALSHAYA GROUP IN MIDDLE EAST](https://ir.chipotle.com/2023-07-18-CHIPOTLE-ACCELERATES-INTERNATIONAL-EXPANSION-THROUGH-FIRST-EVER-DEVELOPMENT-AGREEMENT-WITH-ALSHAYA-GROUP-IN-MIDDLE-EAST)
+
+
+
+  - [Photos2](https://ir.chipotle.com/2023-07-18-CHIPOTLE-ACCELERATES-INTERNATIONAL-EXPANSION-THROUGH-FIRST-EVER-DEVELOPMENT-AGREEMENT-WITH-ALSHAYA-GROUP-IN-MIDDLE-EAST#assets_20295_122713-3)
+
+- Jun 6, 2023
+
+
+
+[CHIPOTLE MEXICAN GRILL TO ANNOUNCE SECOND QUARTER 2023 RESULTS ON JULY 26, 2023](https://ir.chipotle.com/2023-06-06-CHIPOTLE-MEXICAN-GRILL-TO-ANNOUNCE-SECOND-QUARTER-2023-RESULTS-ON-JULY-26,-2023)
 
 
 Show
 
-25Open
+50
 
 per page
 
-- [print](https://ir.chipotle.com/Financial-Releases?l=25&o=100#print "print")
+- [print](https://ir.chipotle.com/Financial-Releases?l=50#print "print")
 - [Facebook Share](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fir.chipotle.com%2Findex.php%3Fs%3D20295 "Facebook Share")
 - [Linkedin Share](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fir.chipotle.com%2Findex.php%3Fs%3D20295 "Linkedin Share")
 - [Twitter Share](https://twitter.com/share?url=https%3A%2F%2Fir.chipotle.com%2Findex.php%3Fs%3D20295 "Twitter Share")
-- [email](https://ir.chipotle.com/Financial-Releases?l=25&o=100#email "email")
+- [email](https://ir.chipotle.com/Financial-Releases?l=50#email "email")
 - [rss](https://ir.chipotle.com/index.php?s=95&rsspage=20295 "rss")
-
-[Close modal](https://www.chipotle.com/whats-new#)
-
-[Close modal](https://www.chipotle.com/whats-new#)
-
-## Thank You
-
-You've taken the first step in subscribing to the Chipotle email list. You should receive an email from us shortly asking you to verify your email address. Please click the link in that email to complete your subscription.
-
-[Close modal](https://www.chipotle.com/whats-new#)
-
-## Thank You
-
-**Thanks for subscribing to Chipotle mobile updates.**
-
-You will receive a text from us shortly asking you to confirm your mobile number. Please reply to this text to complete the process.
-
-[Close modal](https://www.chipotle.com/whats-new#)
-
-## Unsubscribed
-
-Sorry to see you go. Your request to unsubscribe from all Chipotle promotional emails has been submitted.
-
-If you change your mind and wish to re-subscribe to receive future updates and newsletters from Chipotle, simply enter your email address in the form below.
-
-Cookies are used to support and manage your interactions with our website and process your order. By using our site, you agree to our use of cookies. Learn more in our Privacy Policy.
-
-
-OKAYPRIVACY POLICY
-
-(opens in a new window)
-
-Twitter Widget Iframe
-
-[5](https://ir.chipotle.com/Financial-Releases?l=5) [10](https://ir.chipotle.com/Financial-Releases?l=10) [25](https://ir.chipotle.com/Financial-Releases?l=25) [50](https://ir.chipotle.com/Financial-Releases?l=50) [100](https://ir.chipotle.com/Financial-Releases?l=100)
